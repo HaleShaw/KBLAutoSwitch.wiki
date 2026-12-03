@@ -2,6 +2,10 @@
 
 KBLAutoSwitch 可以按窗口切换中英文输入，也可以通过热键手动操作。本指南介绍安装、窗口规则、状态显示、任务自动化和常见问题。
 
+## 2.5.1 更新
+
+修复企业微信工作台输入模式切换与状态同步，新增[简洁版多尺寸托盘图标](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE%E4%B8%8ERunAny#简洁版托盘图标)。
+
 ## 从这里开始
 
 1. 按[安装与搜狗五笔](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E5%AE%89%E8%A3%85%E4%B8%8E%E6%90%9C%E7%8B%97%E4%BA%94%E7%AC%94)运行程序，并决定由输入法还是 KBLAutoSwitch 处理单按 Shift。
