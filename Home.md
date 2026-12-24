@@ -1,14 +1,6 @@
 # KBLAutoSwitch 使用指南
 
-KBLAutoSwitch 可以按窗口切换中英文输入，也可以通过热键手动操作。本指南介绍安装、窗口规则、状态显示、任务自动化和常见问题。
-
-## 2.5.2 更新
-
-修复 Windows 11 新版记事本等 XAML/WinUI 应用中按 Shift 切不动中英文的问题：这类应用的输入控件在独立线程，输入法上下文跟随该线程。2.5.2 起程序直接跟随实际输入控件的输入法，并用输入法自身的切换键完成中英切换，提示与实际输入保持一致。
-
-## 2.5.1 更新
-
-修复企业微信工作台输入模式切换与状态同步，新增[简洁版多尺寸托盘图标](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE%E4%B8%8ERunAny#简洁版托盘图标)。
+KBLAutoSwitch 可以按窗口切换中英文输入，也可以通过热键手动操作。本指南介绍安装、窗口规则、状态显示、任务自动化和常见问题。当前发布版本 **2.5.2**，历史版本与变更记录见[更新日志](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)。
 
 ## 从这里开始
 
@@ -58,5 +50,6 @@ KBLAutoSwitch 可以按窗口切换中英文输入，也可以通过热键手动
 | [命令行与唤醒](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C%E4%B8%8E%E5%94%A4%E9%86%92) | 参数、退出码与 zTasker 任务 |
 | [更新与回退](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E6%9B%B4%E6%96%B0%E4%B8%8E%E5%9B%9E%E9%80%80) | 检查更新、安装、备份与恢复 |
 | [故障排查](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5) | Shift、CIWORK DESK、状态显示、配置和重启问题 |
+| [更新日志](https://github.com/HaleShaw/KBLAutoSwitch/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97) | 各版本概览，完整记录见仓库 CHANGELOG.md |
 
 [项目仓库](https://github.com/HaleShaw/KBLAutoSwitch) · [下载与更新](https://github.com/HaleShaw/KBLAutoSwitch/releases) · [原作者帮助文档](https://docs.qq.com/doc/DWHFxVXBNbWNxcWpa)
